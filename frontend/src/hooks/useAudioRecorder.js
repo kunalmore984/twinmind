@@ -49,7 +49,7 @@ export function useAudioRecorder({ onChunk }) {
         stopRecording();
       };
 
-      recorder.start();
+      recorder.start(30000);
       setIsRecording(true);
 
       // Flush a chunk every 30s
